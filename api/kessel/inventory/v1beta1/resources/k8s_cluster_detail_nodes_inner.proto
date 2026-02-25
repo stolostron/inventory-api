@@ -25,5 +25,5 @@ message K8sClusterDetailNodesInner {
   // Map of string keys and string values that can be used to organize and
   // categorize (scope and select) resources
   // Todo: Do we require at least 1 label?
-  repeated ResourceLabel labels = 36675587 [ (buf.validate.field).repeated.items.required = true ];
+  repeated ResourceLabel labels = 36675587;
 }
